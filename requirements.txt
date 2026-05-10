@@ -1,0 +1,24 @@
+# --- Sunucu ve API Altyapısı ---
+fastapi
+uvicorn
+python-dotenv
+python-multipart
+
+# --- Yapay Zeka ve RAG Modülleri ---
+google-generativeai
+langchain
+langchain-google-genai
+langchain-chroma
+langchain-huggingface
+sentence-transformers
+chromadb
+
+# --- Veri ve Belge İşleme ---
+PyMuPDF
+Pillow
+fpdf2
+
+# --- Güvenlik ve Kimlik Doğrulama ---
+passlib[bcrypt]
+google-auth
+requests

@@ -1,0 +1,43 @@
+# --- GİZLİLİK VE KİŞİSEL VERİ (GÜVENLİK) ---
+.env
+**/.env
+**/users.json
+**/kullanicilar.json
+**/sessions.json
+**/feedback_log.json
+**/token_usage.json
+**/cache.json
+
+# --- VERİTABANI VE BİNARY DOSYALAR (BOYUT) ---
+chroma_db/
+**/chroma_db/
+**/chroma_db_eski/
+*.sqlite3
+*.db
+*.bin
+*.pkl
+
+# --- GÖRSELLER VE PDF (KLİRLİLİK ENGELLEME) ---
+*.pdf
+**/sayfa_goruntuleri/
+frontend/public/veri/sayfa_goruntuleri/
+
+# --- SİSTEM VE KÜTÜPHANE DOSYALARI ---
+venv/
+.venv/
+env/
+node_modules/
+frontend/node_modules/
+.next/
+frontend/.next/
+.DS_Store
+
+# --- KLASÖR YAPISI KORUMA ---
+# Veri klasörlerini boş gönder ama klasörü oluştur
+backend/veri/*
+!backend/veri/.gitkeep
+frontend/public/veri/*
+!frontend/public/veri/.gitkeep
+
+**/__pycache__/
+*.pyc
